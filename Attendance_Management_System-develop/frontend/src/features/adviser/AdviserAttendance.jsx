@@ -14,7 +14,7 @@ import authService from "../../services/authService";
 import "../../styles/adviser/adviserAttendance.css";
 
 /* =========================================================
-   HELPERS
+  katulong
 ========================================================= */
 
 const normalizeArray = (data) =>
